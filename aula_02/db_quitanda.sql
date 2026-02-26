@@ -1,7 +1,5 @@
 CREATE DATABASE db_quitanda;
 
-DROP DATABASE db_teste;
-
 USE db_quitanda;
 
 CREATE TABLE tb_produtos(
